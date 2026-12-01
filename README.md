@@ -17,3 +17,6 @@
 <img src="assets/toolkit.svg" alt="Toolkit. Build: HTML, CSS, JavaScript, WebGL, Web Audio. AI: Claude Code, my own workflow layer, multi-agent review, hooks and skills. Design: Figma, my own design system, UI/UX. Ship: Cloudflare Workers, D1, Git, Playwright." width="100%">
 
 <sub>Learning HTML, CSS and JavaScript fundamentals in WSU Vancouver's Creative Media and Digital Culture program. Every project here says what I did and what the agents did.</sub>
+
+
+**Class project:** [1 in 385](https://braxhughes.github.io/hughes-braxton-capstone/), my DTC 201 capstone site on CS2 loot-box odds, with a hand-drawn Illustrator infographic and a remix video finished in Premiere. AI use is disclosed on the site.
